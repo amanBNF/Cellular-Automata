@@ -22,6 +22,7 @@ A graphical Cellular Automata simulator built using **C++ and SFML**. The projec
 - Object-Oriented Programming
 - Cellular Automata algorithms
 
+## Image of Project
 - <img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/e933f6a3-27f5-476d-b8d9-7c3de5cd519e" />
 
 
