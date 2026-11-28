@@ -347,6 +347,7 @@ vector<vector<int>> grid(
 );
 
 // ---------------- SIMULATION LOGIC ----------------
+// Can create this in other files also
 
 int countNeighbors(int r, int c) {
 
